@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo-dark.svg" alt="A Shed Called Skynet logo" width="100%">
+  <img src="skynet-banner-black.png" alt="A Shed Called Skynet logo" width="100%">
 </p>
 
 ## About
